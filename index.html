@@ -1,141 +1,37 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- ===========================================
-       HEAD: Meta, Title, External CSS Links
-  ============================================ -->
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Anirudh's Home</title>
-
-  <!-- External CSS -->
-<!--
-  <link rel="stylesheet" href="styles.css">
--->
-  <link rel="stylesheet" href="styles.css?v=2">
-
-  <!-- Academicons CSS -->
-  <link rel="stylesheet" href="https://cdn.rawgit.com/jpswalsh/academicons/master/css/academicons.min.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>anirudh sridharan</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css">
+<style>
+  body { max-width: 40em; margin: 3em auto; padding: 0 1em;
+         font-family: "Times New Roman", Times, serif; font-size: 19px; line-height: 1.5;
+         background: #fff; color: #000; }
+  h1 { font-size: 1.8em; font-weight: normal; margin: 0 0 0.3em 0; }
+  p { margin: 0.4em 0; }
+  a { color: #000; text-decoration: none; }
+  .icons a { font-size: 1.6em; margin-right: 0.5em; }
+  .icons a:hover { color: #0000ee; }
+</style>
 </head>
-
 <body>
-  <!-- ===========================================
-       NAVIGATION BAR
-  ============================================ -->
-  <div class="topnav">
-    <a class="active" href="index.html">Home</a>
-<!--
-    <a href="interests.html">Interests</a>
--->
 
-    <!-- GALLERY DROPDOWN (currently hidden) -->
-    <!--
-    <div class="dropdown">
-      <button class="dropbtn">Gallery</button>
-      <div class="dropdown-content">
-        <a href="images/gallery_recent.html">2019-Present</a>
-        <a href="images/gallery_16_18.html">2016-18</a>
-        <a href="images/gallery_12_16.html">2012-16</a>
-      </div>
-    </div>
-    -->
+<h1>anirudh sridharan</h1>
 
-    <!-- DARK MODE Default -->
-    <script>
-			if (localStorage.getItem('darkMode') !== 'disabled') {
-			document.body.classList.add('dark-mode');
-		}
+<p>I study aging in humans.</p>
 
-			function toggleDarkMode() {
-			document.body.classList.toggle('dark-mode');
-	
-			if (document.body.classList.contains('dark-mode')) {
-			localStorage.setItem('darkMode', 'enabled');
-		} else {
-			localStorage.setItem('darkMode', 'disabled');
-			}
-		}
-	</script>
-	
-	<!-- DARK MODE TOGGLE BUTTON -->
-    <button onclick="toggleDarkMode()" style="float:right; padding:14px 16px; font-size:34px; background:none; border:none; cursor:pointer;">
-      🌓
-    </button>
-    
-  </div>
+<p><i class="fa-solid fa-location-dot"></i> Columbia University, NYC</p>
 
-  <!-- ===========================================
-       MAIN CONTENT: SPLIT IMAGE + TEXT
-  ============================================ -->
-  <div class="content">
+<p>Email: anin90 [at] gmail [dot] com &nbsp;or&nbsp; as8146 [at] cumc [dot] columbia [dot] edu</p>
 
-    <div class="split">
+<p class="icons">
+  <a href="https://docs.google.com/document/d/1d-XrSWA_Cm9XZC3s6HZBH3vr4y8467Ss/edit?usp=drive_link&amp;ouid=112520757155648999272&amp;rtpof=true&amp;sd=true" title="CV"><i class="ai ai-cv"></i></a>
+  <a href="https://scholar.google.com/citations?user=L5pj7qYAAAAJ&amp;hl=en" title="Google Scholar"><i class="ai ai-google-scholar"></i></a>
+  <a href="https://github.com/anin90" title="GitHub"><i class="fa-brands fa-github"></i></a>
+</p>
 
-      <!-- PROFILE IMAGE -->
-      <div class="image-box">
-        <a title="Mei Lai Wah, NY (2025)" rel="nofollow">
-          <img src="images/img16.png" class="profile" alt="Anirudh at Sloan Kettering">
-        </a>
-      </div>
-
-      <!-- TEXT CONTENT -->
-      <div class="text-box">
-
-        <!-- INTRODUCTION -->
-        <p>Hey! Welcome. I'm <strong>Anirudh</strong>.</p>
-
-        <p>
-          I’m a computational biologist at
-          <a href="https://www.publichealth.columbia.edu/research/centers/robert-n-butler-columbia-aging-center/">
-			  Columbia Aging Center</a>
-          with interests in metabolism and life-course epidemiology. My research focuses on applying 
-          statistical and reproducible computational approaches to large-scale biomedical data, 
-          with a focus on how exposures and interventions reshape systemic metabolism and biological aging.
-          
-        </p>
-
-        <!-- ===========================================
-             LINKS: CV, Google Scholar
-        ============================================ -->
-	    <p class="links">
-	      <a href="https://docs.google.com/document/d/1d-XrSWA_Cm9XZC3s6HZBH3vr4y8467Ss/edit?usp=drive_link&ouid=112520757155648999272&rtpof=true&sd=true" target="_blank" title="my CV"><i class="ai ai-cv ai-3x"></i></a>
-	      <a href="https://scholar.google.co.in/citations?user=L5pj7qYAAAAJ&hl=en" target="_blank" title="my google scholar"><i class="ai ai-google-scholar ai-3x"></i></a>
-	    </p>
-
-        <!-- ===========================================
-             CONTACT INFO
-        ============================================ -->
-        <p>Email: anin90@gmail.com (or) as8146@cumc.columbia.edu</p>
-        <p>
-          Twitter: <a href="https://x.com/@aniisnotreal" target="_blank">@aniisnotreal</a>
-        </p>
-
-      </div>
-
-    </div>
-
-  </div>
-
-  <!-- ===========================================
-       SCRIPTS: Ionicons + Dark Mode Script
-  ============================================ -->
-  <!-- Ionicons -->
-  <script src="https://unpkg.com/ionicons@4.5.9-1/dist/ionicons.js"></script>
-
-  <!-- Dark mode script -->
-  <script>
-    if (localStorage.getItem('darkMode') === 'enabled') {
-      document.body.classList.add('dark-mode');
-    }
-
-    function toggleDarkMode() {
-      document.body.classList.toggle('dark-mode');
-      if (document.body.classList.contains('dark-mode')) {
-        localStorage.setItem('darkMode', 'enabled');
-      } else {
-        localStorage.setItem('darkMode', 'disabled');
-      }
-    }
-  </script>
 </body>
 </html>
